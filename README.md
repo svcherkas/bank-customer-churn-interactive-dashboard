@@ -53,8 +53,7 @@ The dashboard enables dynamic exploration of key customer segments and supports 
 ### Churn Segment Analysis  
 ![Churn Analysis](churn_analysis.png)
 
-### Data Structure (Pivot Tables)  
-![Data Structure](data_structure.png)
+
 
 ---
 
